@@ -1,0 +1,36 @@
+name: Open-Core Offline Verification CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  offline-benchmark-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install open-core package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev,full,insar]"
+      - name: Run offline open-core CLI verification
+        run: |
+          python -m natural_model.cli validate-configs
+          python -m natural_model.cli physics-sanity
+          python -m natural_model.cli coupled2d-sanity
+          python -m natural_model.cli audit-provenance
+          python -m natural_model.cli audit-insar
+          python -m natural_model.cli refresh-basin --basin all --state-dir /tmp/ci_oc_refresh
+      - name: Run offline open-core unit and benchmark tests
+        run: |
+          python -m pytest -q tests/
+          python benchmarks/run_stage4_cdmx_benchmark.py --out-json /tmp/ci_cdmx.json
+          python benchmarks/run_stage4b_coupled2d_benchmark.py --mode all --out-json /tmp/ci_s4b.json
+          python benchmarks/run_stage4c_drift_benchmark.py --mode all --out-json /tmp/ci_s4c.json

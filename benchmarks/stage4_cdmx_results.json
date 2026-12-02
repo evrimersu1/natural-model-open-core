@@ -1,0 +1,612 @@
+{
+  "generated_at_utc": "2026-11-29T14:28:50.731971+00:00",
+  "basin_id": "mexico_cdmx",
+  "source_parquet": "data/curated/mexico_cdmx_observations.parquet",
+  "zero_shot_physics_sha256": {
+    "unmodified_vs_stage3_d581645": true,
+    "module_hashes": {
+      "__init__.py": "9b2b4b6bde96369d1580c72a2b8b6c78d144be1152fee44d8550a985735ac2b2",
+      "calibration.py": "8b4e3a417e8c0b6292cdcfd5fb16c194e455431f9f52ef27e1b9e2ef27ed6085",
+      "insar_assimilation.py": "bcbcf3f5dd57ab73b271fd945a3d7b3f4f788ef229e1e72134a5525790f365ed",
+      "karst_adapter.py": "e9de6641e3ec07631297835a5da572e411e9f635b1e1119e6f0a71a3081530af",
+      "mass_balance.py": "b75491c5daac05a8ef453f93d703445b062fb33b1bf9d3fbfa65299b544bf10b",
+      "poroelastic_1d.py": "00a49829ead4b4cc4887ace8b84dcff2ec564f5124f062f7bb4defd266f1d693"
+    }
+  },
+  "cross_modal_alignment": {
+    "primary_143D_07132_131313": {
+      "basin_id": "mexico_cdmx",
+      "modality": "INSAR_LOS",
+      "frame_id": "143D_07132_131313",
+      "n_stations": 12,
+      "rmse_mm_yr": 28.8685,
+      "bias_mm_yr": -3.81,
+      "r_pearson": 0.9176,
+      "per_station": [
+        {
+          "station_id": "ICMX",
+          "lat": 19.40564,
+          "lon": -99.17085,
+          "n_gnss_epochs": 2912,
+          "n_insar_pixels": 50,
+          "nearest_insar_km": 0.833,
+          "has_3d_gnss": true,
+          "look_vec": [
+            0.6969,
+            -0.12901,
+            0.70546
+          ],
+          "gnss_v_los_mm_yr": -16.096,
+          "insar_v_los_mm_yr": -21.451,
+          "raw_diff_mm_yr": -5.355,
+          "dedatum_diff_mm_yr": -1.545
+        },
+        {
+          "station_id": "MMX1",
+          "lat": 19.43165,
+          "lon": -99.06839,
+          "n_gnss_epochs": 3486,
+          "n_insar_pixels": 50,
+          "nearest_insar_km": 0.487,
+          "has_3d_gnss": true,
+          "look_vec": [
+            0.6898,
+            -0.12809,
+            0.71258
+          ],
+          "gnss_v_los_mm_yr": -201.753,
+          "insar_v_los_mm_yr": -190.923,
+          "raw_diff_mm_yr": 10.83,
+          "dedatum_diff_mm_yr": 14.64
+        },
+        {
+          "station_id": "MXAZ",
+          "lat": 19.55447,
+          "lon": -99.22827,
+          "n_gnss_epochs": 569,
+          "n_insar_pixels": 48,
+          "nearest_insar_km": 0.485,
+          "has_3d_gnss": true,
+          "look_vec": [
+            0.70254,
+            -0.12957,
+            0.69975
+          ],
+          "gnss_v_los_mm_yr": 1.649,
+          "insar_v_los_mm_yr": -5.216,
+          "raw_diff_mm_yr": -6.865,
+          "dedatum_diff_mm_yr": -3.055
+        },
+        {
+          "station_id": "MXMX",
+          "lat": 19.43145,
+          "lon": -99.17534,
+          "n_gnss_epochs": 808,
+          "n_insar_pixels": 48,
+          "nearest_insar_km": 0.339,
+          "has_3d_gnss": true,
+          "look_vec": [
+            0.69727,
+            -0.12903,
+            0.7051
+          ],
+          "gnss_v_los_mm_yr": -4.289,
+          "insar_v_los_mm_yr": -14.234,
+          "raw_diff_mm_yr": -9.945,
+          "dedatum_diff_mm_yr": -6.135
+        },
+        {
+          "station_id": "MXTM",
+          "lat": 19.48442,
+          "lon": -98.97851,
+          "n_gnss_epochs": 548,
+          "n_insar_pixels": 48,
+          "nearest_insar_km": 0.253,
+          "has_3d_gnss": true,
+          "look_vec": [
+            0.68487,
+            -0.12741,
+            0.71744
+          ],
+          "gnss_v_los_mm_yr": -191.745,
+          "insar_v_los_mm_yr": -132.018,
+          "raw_diff_mm_yr": 59.727,
+          "dedatum_diff_mm_yr": 63.537
+        },
+        {
+          "station_id": "MXTX",
+          "lat": 19.53963,
+          "lon": -98.87629,
+          "n_gnss_epochs": 1948,
+          "n_insar_pixels": 48,
+          "nearest_insar_km": 0.704,
+          "has_3d_gnss": true,
+          "look_vec": [
+            0.67889,
+            -0.12659,
+            0.72324
+          ],
+          "gnss_v_los_mm_yr": -10.943,
+          "insar_v_los_mm_yr": 8.549,
+          "raw_diff_mm_yr": 19.492,
+          "dedatum_diff_mm_yr": 23.302
+        },
+        {
+          "station_id": "SSNX",
+          "lat": 19.32716,
+          "lon": -99.17677,
+          "n_gnss_epochs": 726,
+          "n_insar_pixels": 49,
+          "nearest_insar_km": 0.403,
+          "has_3d_gnss": true,
+          "look_vec": [
+            0.69603,
+            -0.12896,
+            0.70634
+          ],
+          "gnss_v_los_mm_yr": -0.458,
+          "insar_v_los_mm_yr": -10.932,
+          "raw_diff_mm_yr": -10.474,
+          "dedatum_diff_mm_yr": -6.664
+        },
+        {
+          "station_id": "UFXN",
+          "lat": 19.24159,
+          "lon": -98.91564,
+          "n_gnss_epochs": 410,
+          "n_insar_pixels": 51,
+          "nearest_insar_km": 0.763,
+          "has_3d_gnss": true,
+          "look_vec": [
+            0.67675,
+            -0.12654,
+            0.72526
+          ],
+          "gnss_v_los_mm_yr": -90.77,
+          "insar_v_los_mm_yr": -88.562,
+          "raw_diff_mm_yr": 2.208,
+          "dedatum_diff_mm_yr": 6.018
+        },
+        {
+          "station_id": "UJAL",
+          "lat": 19.31313,
+          "lon": -99.22624,
+          "n_gnss_epochs": 562,
+          "n_insar_pixels": 49,
+          "nearest_insar_km": 0.808,
+          "has_3d_gnss": true,
+          "look_vec": [
+            0.69963,
+            -0.12943,
+            0.70268
+          ],
+          "gnss_v_los_mm_yr": -38.08,
+          "insar_v_los_mm_yr": -2.11,
+          "raw_diff_mm_yr": 35.97,
+          "dedatum_diff_mm_yr": 39.78
+        },
+        {
+          "station_id": "UNVA",
+          "lat": 19.48363,
+          "lon": -99.14715,
+          "n_gnss_epochs": 1787,
+          "n_insar_pixels": 48,
+          "nearest_insar_km": 0.223,
+          "has_3d_gnss": true,
+          "look_vec": [
+            0.69613,
+            -0.12884,
+            0.70626
+          ],
+          "gnss_v_los_mm_yr": -7.03,
+          "insar_v_los_mm_yr": -25.836,
+          "raw_diff_mm_yr": -18.807,
+          "dedatum_diff_mm_yr": -14.996
+        },
+        {
+          "station_id": "UTAC",
+          "lat": 19.40448,
+          "lon": -99.19518,
+          "n_gnss_epochs": 538,
+          "n_insar_pixels": 49,
+          "nearest_insar_km": 0.611,
+          "has_3d_gnss": true,
+          "look_vec": [
+            0.69785,
+            -0.12913,
+            0.70451
+          ],
+          "gnss_v_los_mm_yr": -0.028,
+          "insar_v_los_mm_yr": -2.293,
+          "raw_diff_mm_yr": -2.265,
+          "dedatum_diff_mm_yr": 1.545
+        },
+        {
+          "station_id": "UTUL",
+          "lat": 19.2558,
+          "lon": -99.01631,
+          "n_gnss_epochs": 965,
+          "n_insar_pixels": 50,
+          "nearest_insar_km": 0.886,
+          "has_3d_gnss": true,
+          "look_vec": [
+            0.68473,
+            -0.12758,
+            0.71754
+          ],
+          "gnss_v_los_mm_yr": -24.154,
+          "insar_v_los_mm_yr": -85.119,
+          "raw_diff_mm_yr": -60.965,
+          "dedatum_diff_mm_yr": -57.155
+        }
+      ]
+    },
+    "secondary_078A_07049_131313": {
+      "basin_id": "mexico_cdmx",
+      "modality": "INSAR_LOS",
+      "frame_id": "078A_07049_131313",
+      "n_stations": 12,
+      "rmse_mm_yr": 36.8171,
+      "bias_mm_yr": -0.7805,
+      "r_pearson": 0.8686,
+      "per_station": [
+        {
+          "station_id": "ICMX",
+          "lat": 19.40564,
+          "lon": -99.17085,
+          "n_gnss_epochs": 2912,
+          "n_insar_pixels": 50,
+          "nearest_insar_km": 0.846,
+          "has_3d_gnss": true,
+          "look_vec": [
+            -0.68682,
+            -0.12773,
+            0.71552
+          ],
+          "gnss_v_los_mm_yr": -21.378,
+          "insar_v_los_mm_yr": -20.911,
+          "raw_diff_mm_yr": 0.467,
+          "dedatum_diff_mm_yr": 1.247
+        },
+        {
+          "station_id": "MMX1",
+          "lat": 19.43165,
+          "lon": -99.06839,
+          "n_gnss_epochs": 3492,
+          "n_insar_pixels": 50,
+          "nearest_insar_km": 0.551,
+          "has_3d_gnss": true,
+          "look_vec": [
+            -0.69468,
+            -0.1287,
+            0.70771
+          ],
+          "gnss_v_los_mm_yr": -202.727,
+          "insar_v_los_mm_yr": -168.646,
+          "raw_diff_mm_yr": 34.081,
+          "dedatum_diff_mm_yr": 34.862
+        },
+        {
+          "station_id": "MXAZ",
+          "lat": 19.55447,
+          "lon": -99.22827,
+          "n_gnss_epochs": 569,
+          "n_insar_pixels": 48,
+          "nearest_insar_km": 0.45,
+          "has_3d_gnss": true,
+          "look_vec": [
+            -0.6851,
+            -0.12738,
+            0.71723
+          ],
+          "gnss_v_los_mm_yr": -0.137,
+          "insar_v_los_mm_yr": -14.783,
+          "raw_diff_mm_yr": -14.647,
+          "dedatum_diff_mm_yr": -13.865
+        },
+        {
+          "station_id": "MXMX",
+          "lat": 19.43145,
+          "lon": -99.17534,
+          "n_gnss_epochs": 808,
+          "n_insar_pixels": 48,
+          "nearest_insar_km": 0.375,
+          "has_3d_gnss": true,
+          "look_vec": [
+            -0.68719,
+            -0.12775,
+            0.71516
+          ],
+          "gnss_v_los_mm_yr": -4.36,
+          "insar_v_los_mm_yr": -16.207,
+          "raw_diff_mm_yr": -11.848,
+          "dedatum_diff_mm_yr": -11.067
+        },
+        {
+          "station_id": "MXTM",
+          "lat": 19.48442,
+          "lon": -98.97851,
+          "n_gnss_epochs": 548,
+          "n_insar_pixels": 48,
+          "nearest_insar_km": 0.216,
+          "has_3d_gnss": true,
+          "look_vec": [
+            -0.70089,
+            -0.12943,
+            0.70143
+          ],
+          "gnss_v_los_mm_yr": -202.609,
+          "insar_v_los_mm_yr": -119.373,
+          "raw_diff_mm_yr": 83.236,
+          "dedatum_diff_mm_yr": 84.017
+        },
+        {
+          "station_id": "MXTX",
+          "lat": 19.53963,
+          "lon": -98.87629,
+          "n_gnss_epochs": 1948,
+          "n_insar_pixels": 38,
+          "nearest_insar_km": 0.662,
+          "has_3d_gnss": true,
+          "look_vec": [
+            -0.70789,
+            -0.13023,
+            0.69421
+          ],
+          "gnss_v_los_mm_yr": -7.934,
+          "insar_v_los_mm_yr": 9.368,
+          "raw_diff_mm_yr": 17.302,
+          "dedatum_diff_mm_yr": 18.082
+        },
+        {
+          "station_id": "SSNX",
+          "lat": 19.32716,
+          "lon": -99.17677,
+          "n_gnss_epochs": 726,
+          "n_insar_pixels": 49,
+          "nearest_insar_km": 0.348,
+          "has_3d_gnss": true,
+          "look_vec": [
+            -0.6859,
+            -0.12767,
+            0.7164
+          ],
+          "gnss_v_los_mm_yr": -0.818,
+          "insar_v_los_mm_yr": -4.185,
+          "raw_diff_mm_yr": -3.366,
+          "dedatum_diff_mm_yr": -2.586
+        },
+        {
+          "station_id": "UFXN",
+          "lat": 19.24159,
+          "lon": -98.91564,
+          "n_gnss_epochs": 410,
+          "n_insar_pixels": 50,
+          "nearest_insar_km": 0.746,
+          "has_3d_gnss": true,
+          "look_vec": [
+            -0.70241,
+            -0.12983,
+            0.69983
+          ],
+          "gnss_v_los_mm_yr": -69.42,
+          "insar_v_los_mm_yr": -64.592,
+          "raw_diff_mm_yr": 4.828,
+          "dedatum_diff_mm_yr": 5.609
+        },
+        {
+          "station_id": "UJAL",
+          "lat": 19.31313,
+          "lon": -99.22624,
+          "n_gnss_epochs": 562,
+          "n_insar_pixels": 47,
+          "nearest_insar_km": 0.75,
+          "has_3d_gnss": true,
+          "look_vec": [
+            -0.68201,
+            -0.12718,
+            0.7202
+          ],
+          "gnss_v_los_mm_yr": -37.729,
+          "insar_v_los_mm_yr": 17.206,
+          "raw_diff_mm_yr": 54.936,
+          "dedatum_diff_mm_yr": 55.715
+        },
+        {
+          "station_id": "UNVA",
+          "lat": 19.48363,
+          "lon": -99.14715,
+          "n_gnss_epochs": 1791,
+          "n_insar_pixels": 48,
+          "nearest_insar_km": 0.164,
+          "has_3d_gnss": true,
+          "look_vec": [
+            -0.68982,
+            -0.12804,
+            0.71257
+          ],
+          "gnss_v_los_mm_yr": -7.463,
+          "insar_v_los_mm_yr": -18.825,
+          "raw_diff_mm_yr": -11.362,
+          "dedatum_diff_mm_yr": -10.581
+        },
+        {
+          "station_id": "UTAC",
+          "lat": 19.40448,
+          "lon": -99.19518,
+          "n_gnss_epochs": 538,
+          "n_insar_pixels": 49,
+          "nearest_insar_km": 0.675,
+          "has_3d_gnss": true,
+          "look_vec": [
+            -0.68588,
+            -0.12761,
+            0.71644
+          ],
+          "gnss_v_los_mm_yr": -0.514,
+          "insar_v_los_mm_yr": -2.542,
+          "raw_diff_mm_yr": -2.027,
+          "dedatum_diff_mm_yr": -1.247
+        },
+        {
+          "station_id": "UTUL",
+          "lat": 19.2558,
+          "lon": -99.01631,
+          "n_gnss_epochs": 965,
+          "n_insar_pixels": 50,
+          "nearest_insar_km": 0.824,
+          "has_3d_gnss": true,
+          "look_vec": [
+            -0.69528,
+            -0.12893,
+            0.70708
+          ],
+          "gnss_v_los_mm_yr": -34.519,
+          "insar_v_los_mm_yr": -99.274,
+          "raw_diff_mm_yr": -64.755,
+          "dedatum_diff_mm_yr": -63.974
+        }
+      ]
+    }
+  },
+  "closed_basin_mass_balance": {
+    "n_zones": 5,
+    "max_mass_closure_residual": 1.3292318634672284e-15
+  },
+  "causal_blind_2022_2025_forecast": {
+    "zero_gnss_in_training": true,
+    "strict_cutoff_utc": 1640995199,
+    "max_insar_t_end_utc_used": 1604102400,
+    "three_station_blind_rmse_mm_yr": 15.34,
+    "uncalibrated_1d_pde_prior_rmse_mm_yr": 197.15,
+    "raw_causal_insar_extrapolation_rmse_mm_yr": 20.04,
+    "rmse_reduction_vs_uncalibrated_pde_pct": 92.2,
+    "rmse_reduction_vs_raw_insar_pct": 23.4,
+    "max_plastic_violation": 0.0,
+    "mmx1_counterfactual_recharge": {
+      "baseline_post_2021_plastic_mm": 1056.06,
+      "plus50m_post_2021_plastic_mm": 6.19,
+      "plastic_arrest_pct": 99.41,
+      "max_plastic_violation": 0.0
+    },
+    "per_station": {
+      "MMX1": {
+        "zone": "Centro Historico",
+        "lat": 19.43165,
+        "lon": -99.06839,
+        "causal_insar_v_z_mm_yr": -271.94,
+        "causal_insar_n_ifgs": 138,
+        "causal_insar_max_t_end_utc": 1604102400,
+        "observed_blind_2022_2025_secant_mm_yr": -302.45,
+        "predicted_blind_2022_2025_secant_mm_yr": -281.13,
+        "secant_error_mm_yr": 21.33,
+        "uncalibrated_1d_pde_prior_mm_yr": -232.61,
+        "raw_causal_insar_extrapolation_mm_yr": -271.94,
+        "max_plastic_violation": 0.0,
+        "counterfactual_plus50m": {
+          "baseline_post_2021_plastic_mm": 1056.06,
+          "plus50m_post_2021_plastic_mm": 6.19,
+          "plastic_arrest_pct": 99.41,
+          "max_plastic_violation": 0.0
+        }
+      },
+      "ICMX": {
+        "zone": "Centro Historico",
+        "lat": 19.40564,
+        "lon": -99.17085,
+        "causal_insar_v_z_mm_yr": -31.05,
+        "causal_insar_n_ifgs": 135,
+        "causal_insar_max_t_end_utc": 1604102400,
+        "observed_blind_2022_2025_secant_mm_yr": -27.32,
+        "predicted_blind_2022_2025_secant_mm_yr": -35.03,
+        "secant_error_mm_yr": -7.71,
+        "uncalibrated_1d_pde_prior_mm_yr": -232.85,
+        "raw_causal_insar_extrapolation_mm_yr": -31.05,
+        "max_plastic_violation": 0.0
+      },
+      "MXTX": {
+        "zone": "Ecatepec North",
+        "lat": 19.53963,
+        "lon": -98.87629,
+        "causal_insar_v_z_mm_yr": 10.45,
+        "causal_insar_n_ifgs": 184,
+        "causal_insar_max_t_end_utc": 1604102400,
+        "observed_blind_2022_2025_secant_mm_yr": -16.11,
+        "predicted_blind_2022_2025_secant_mm_yr": -29.97,
+        "secant_error_mm_yr": -13.86,
+        "uncalibrated_1d_pde_prior_mm_yr": -279.7,
+        "raw_causal_insar_extrapolation_mm_yr": 0.0,
+        "max_plastic_violation": 0.0
+      }
+    }
+  },
+  "urban_infrastructure_shear_contrast": {
+    "frame_id": "143D_07132_131313",
+    "mean_lacustrine_margin_shear_mm_per_km_yr": 14.54,
+    "mean_bedrock_control_shear_mm_per_km_yr": 1.71,
+    "contrast_ratio": 8.52,
+    "lacustrine_sites": {
+      "Centro_Historico": {
+        "v_los_mm_yr": -76.66,
+        "shear_grad_mm_per_km_yr": 17.28,
+        "sigma_grad_mm_per_km_yr": 0.86,
+        "n_pixels": 50
+      },
+      "AICM_Texcoco_Margin": {
+        "v_los_mm_yr": -175.05,
+        "shear_grad_mm_per_km_yr": 14.56,
+        "sigma_grad_mm_per_km_yr": 1.32,
+        "n_pixels": 52
+      },
+      "Tlahuac_Metro_L12": {
+        "v_los_mm_yr": -106.4,
+        "shear_grad_mm_per_km_yr": 15.37,
+        "sigma_grad_mm_per_km_yr": 3.87,
+        "n_pixels": 49
+      },
+      "Nezahualcoyotl_Core": {
+        "v_los_mm_yr": -178.6,
+        "shear_grad_mm_per_km_yr": 13.86,
+        "sigma_grad_mm_per_km_yr": 2.43,
+        "n_pixels": 50
+      },
+      "Iztapalapa_Fault_Zone": {
+        "v_los_mm_yr": -60.6,
+        "shear_grad_mm_per_km_yr": 11.65,
+        "sigma_grad_mm_per_km_yr": 2.01,
+        "n_pixels": 48
+      }
+    },
+    "bedrock_sites": {
+      "Pedregal_Basalt_UNAM": {
+        "v_los_mm_yr": -9.42,
+        "shear_grad_mm_per_km_yr": 2.06,
+        "sigma_grad_mm_per_km_yr": 0.67,
+        "n_pixels": 50
+      },
+      "Atizapan_Bedrock": {
+        "v_los_mm_yr": -2.4,
+        "shear_grad_mm_per_km_yr": 1.28,
+        "sigma_grad_mm_per_km_yr": 0.81,
+        "n_pixels": 48
+      },
+      "Santa_Fe_Volcanic_Rim": {
+        "v_los_mm_yr": 4.85,
+        "shear_grad_mm_per_km_yr": 1.78,
+        "sigma_grad_mm_per_km_yr": 0.48,
+        "n_pixels": 47
+      }
+    }
+  },
+  "gates": {
+    "physics_unmodified_sha256_ok": true,
+    "insar_gnss_align_ok": true,
+    "mass_closure_ok": true,
+    "leakage_free": true,
+    "plastic_irreversible_ok": true,
+    "counterfactual_arrest_ok": true,
+    "causal_blind_forecast_ok": true,
+    "urban_shear_contrast_ok": true
+  },
+  "overall_pass": true
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "frozen_at_utc": "2026-11-27T00:00:00Z",
+  "policy": "IMMUTABLE during autonomous sprints (.sprint_lock). Zero spatial or temporal leakage permitted.",
+  "basins": {
+    "tule_5_022_13": {
+      "temporal_split": {
+        "train_start": "2015-01-01",
+        "train_end": "2020-12-31",
+        "test_drought_start": "2021-01-01",
+        "test_drought_end": "2022-12-31",
+        "test_rebound_start": "2023-01-01",
+        "test_rebound_end": "2024-12-31"
+      },
+      "spatial_holdout": {
+        "exclusion_buffer_km": 10.0,
+        "well_holdout_fraction": 0.20,
+        "cv_folds": 5,
+        "random_seed": 20261127,
+        "strictly_withheld_cgps": ["P566", "P565", "P056"],
+        "strictly_withheld_extensometers": ["USGS_PIXLEY"]
+      }
+    },
+    "konya_kcb": {
+      "temporal_split": {
+        "train_start": "2016-01-01",
+        "train_end": "2021-12-31",
+        "test_start": "2022-01-01",
+        "test_end": "2025-12-31"
+      },
+      "spatial_holdout": {
+        "exclusion_buffer_km": 10.0,
+        "well_holdout_fraction": 0.25,
+        "obruk_holdout_fraction": 0.25,
+        "random_seed": 20261127,
+        "strictly_withheld_cgps": ["KONY", "KARA"]
+      }
+    },
+    "mexico_cdmx": {
+      "temporal_split": {
+        "train_start": "2015-01-01",
+        "train_end": "2021-12-31",
+        "test_start": "2022-01-01",
+        "test_end": "2025-12-31"
+      },
+      "spatial_holdout": {
+        "exclusion_buffer_km": 10.0,
+        "well_holdout_fraction": 0.25,
+        "random_seed": 20261127,
+        "strictly_withheld_cgps": ["MMX1", "ICMX", "MXTX"]
+      }
+    }
+  }
+}

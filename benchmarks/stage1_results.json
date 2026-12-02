@@ -1,0 +1,198 @@
+{
+  "basin_id": "tule_5_022_13",
+  "observation_parquet": "data/curated/tule_5_022_13_observations.parquet",
+  "well_station": "355933119062001",
+  "primary_gnss_station": "P056",
+  "secondary_gnss_station": "CRCN",
+  "alignment_backend": "natural_model.operators.forward.align_ungridded_well_gnss",
+  "thresholds": {
+    "require_beat_ml_pct": 25.0,
+    "require_rebound_beat_b2_pct": 30.0,
+    "max_mass_residual": 1e-10
+  },
+  "primary_metrics": {
+    "B0LinearTrend": {
+      "n_train": 937,
+      "n_holdout_2021_2024": 1261,
+      "n_drought_2021_2022": 722,
+      "n_rebound_2023_2024": 539,
+      "train_rmse_mm": 9.571788083007723,
+      "holdout_2021_2024_rmse_mm": 26.122023843643817,
+      "drought_2021_2022_rmse_mm": 24.21574244971803,
+      "rebound_2023_2024_rmse_mm": 28.47626189254941,
+      "max_plastic_violation": 0.0,
+      "final_total_mm": -420.8411202518972,
+      "final_elastic_mm": -420.8411202518972,
+      "final_plastic_mm": 0.0,
+      "observed_final_mm": -415.7859999999971
+    },
+    "B1UnconstrainedML": {
+      "n_train": 937,
+      "n_holdout_2021_2024": 1261,
+      "n_drought_2021_2022": 722,
+      "n_rebound_2023_2024": 539,
+      "train_rmse_mm": 37.46190576791878,
+      "holdout_2021_2024_rmse_mm": 226.12184638201416,
+      "drought_2021_2022_rmse_mm": 156.61758171303399,
+      "rebound_2023_2024_rmse_mm": 294.55893710698956,
+      "max_plastic_violation": 0.0,
+      "final_total_mm": -107.01169678186908,
+      "final_elastic_mm": -107.01169678186908,
+      "final_plastic_mm": 0.0,
+      "observed_final_mm": -415.7859999999971
+    },
+    "B1bMLWithTimeAndCumHead": {
+      "n_train": 937,
+      "n_holdout_2021_2024": 1261,
+      "n_drought_2021_2022": 722,
+      "n_rebound_2023_2024": 539,
+      "train_rmse_mm": 3.7792744144902537,
+      "holdout_2021_2024_rmse_mm": 32.122538604691776,
+      "drought_2021_2022_rmse_mm": 17.101490363348802,
+      "rebound_2023_2024_rmse_mm": 44.96990269757554,
+      "max_plastic_violation": 0.0,
+      "final_total_mm": -484.1468974203392,
+      "final_elastic_mm": -484.1468974203392,
+      "final_plastic_mm": 0.0,
+      "observed_final_mm": -415.7859999999971
+    },
+    "B2StaticLinearSlope": {
+      "n_train": 937,
+      "n_holdout_2021_2024": 1261,
+      "n_drought_2021_2022": 722,
+      "n_rebound_2023_2024": 539,
+      "train_rmse_mm": 45.9513851444419,
+      "holdout_2021_2024_rmse_mm": 221.74454363964486,
+      "drought_2021_2022_rmse_mm": 158.48844518723828,
+      "rebound_2023_2024_rmse_mm": 285.287214458124,
+      "max_plastic_violation": 0.0,
+      "final_total_mm": -97.81126986955641,
+      "final_elastic_mm": -97.81126986955641,
+      "final_plastic_mm": 0.0,
+      "observed_final_mm": -415.7859999999971
+    },
+    "PoroelasticModel": {
+      "n_train": 937,
+      "n_holdout_2021_2024": 1261,
+      "n_drought_2021_2022": 722,
+      "n_rebound_2023_2024": 539,
+      "train_rmse_mm": 6.5748060932250105,
+      "holdout_2021_2024_rmse_mm": 12.874614323278696,
+      "drought_2021_2022_rmse_mm": 16.102419256485028,
+      "rebound_2023_2024_rmse_mm": 6.36141867469016,
+      "max_plastic_violation": 0.0,
+      "final_total_mm": -426.6878286148972,
+      "final_elastic_mm": -24.57071578114265,
+      "final_plastic_mm": -402.11711283375456,
+      "observed_final_mm": -415.7859999999971
+    }
+  },
+  "secondary_diagnostic_metrics": {
+    "station": "CRCN",
+    "models": {
+      "B0LinearTrend": {
+        "n_train": 937,
+        "n_holdout_2021_2024": 1261,
+        "n_drought_2021_2022": 722,
+        "n_rebound_2023_2024": 539,
+        "train_rmse_mm": 36.43932807069297,
+        "holdout_2021_2024_rmse_mm": 284.3939318579617,
+        "drought_2021_2022_rmse_mm": 264.41920589979986,
+        "rebound_2023_2024_rmse_mm": 309.1346402704032,
+        "max_plastic_violation": 0.0,
+        "final_total_mm": -758.6578824604038,
+        "final_elastic_mm": -758.6578824604038,
+        "final_plastic_mm": 0.0,
+        "observed_final_mm": -986.9340000000016
+      },
+      "B1UnconstrainedML": {
+        "n_train": 937,
+        "n_holdout_2021_2024": 1261,
+        "n_drought_2021_2022": 722,
+        "n_rebound_2023_2024": 539,
+        "train_rmse_mm": 75.05349109158263,
+        "holdout_2021_2024_rmse_mm": 621.7504463163724,
+        "drought_2021_2022_rmse_mm": 461.8359759765245,
+        "rebound_2023_2024_rmse_mm": 786.5664437395799,
+        "max_plastic_violation": 0.0,
+        "final_total_mm": -196.0702872077601,
+        "final_elastic_mm": -196.0702872077601,
+        "final_plastic_mm": 0.0,
+        "observed_final_mm": -986.9340000000016
+      },
+      "B1bMLWithTimeAndCumHead": {
+        "n_train": 937,
+        "n_holdout_2021_2024": 1261,
+        "n_drought_2021_2022": 722,
+        "n_rebound_2023_2024": 539,
+        "train_rmse_mm": 12.392400635682632,
+        "holdout_2021_2024_rmse_mm": 183.2227153322643,
+        "drought_2021_2022_rmse_mm": 104.14961177609325,
+        "rebound_2023_2024_rmse_mm": 252.99997508783113,
+        "max_plastic_violation": 0.0,
+        "final_total_mm": -1283.1051050611024,
+        "final_elastic_mm": -1283.1051050611024,
+        "final_plastic_mm": 0.0,
+        "observed_final_mm": -986.9340000000016
+      },
+      "B2StaticLinearSlope": {
+        "n_train": 937,
+        "n_holdout_2021_2024": 1261,
+        "n_drought_2021_2022": 722,
+        "n_rebound_2023_2024": 539,
+        "train_rmse_mm": 88.27284369112229,
+        "holdout_2021_2024_rmse_mm": 637.3883857291343,
+        "drought_2021_2022_rmse_mm": 507.47993691813065,
+        "rebound_2023_2024_rmse_mm": 778.130980340074,
+        "max_plastic_violation": 0.0,
+        "final_total_mm": -162.71426360509514,
+        "final_elastic_mm": -162.71426360509514,
+        "final_plastic_mm": 0.0,
+        "observed_final_mm": -986.9340000000016
+      },
+      "PoroelasticModel": {
+        "n_train": 937,
+        "n_holdout_2021_2024": 1261,
+        "n_drought_2021_2022": 722,
+        "n_rebound_2023_2024": 539,
+        "train_rmse_mm": 65.12615212936434,
+        "holdout_2021_2024_rmse_mm": 138.61870078498015,
+        "drought_2021_2022_rmse_mm": 127.95614828316116,
+        "rebound_2023_2024_rmse_mm": 151.73182485727426,
+        "max_plastic_violation": 0.0,
+        "final_total_mm": -896.4416626213479,
+        "final_elastic_mm": -20.59955365103664,
+        "final_plastic_mm": -875.8421089703112,
+        "observed_final_mm": -986.9340000000016
+      }
+    }
+  },
+  "comparisons_primary": {
+    "poroelastic_vs_b1_holdout_reduction_pct": 94.30633769833628,
+    "poroelastic_vs_b1b_holdout_reduction_pct": 59.92030866016845,
+    "poroelastic_vs_b1b_rebound_reduction_pct": 85.85405283735886,
+    "poroelastic_vs_b2_holdout_reduction_pct": 94.19394312393943,
+    "poroelastic_vs_b2_rebound_reduction_pct": 97.77017042745042
+  },
+  "counterfactual_recharge_diagnostic": {
+    "recharge_delta_head_m": 50.0,
+    "start_date_utc": "2021-01-01",
+    "baseline_holdout_plastic_mm": -226.825745318508,
+    "plus50m_holdout_plastic_mm": -16.770833569985044,
+    "plastic_arrest_reduction_pct": 92.60629187112974,
+    "pure_pde_no_external_creep": true
+  },
+  "mass_balance": {
+    "n_zones": 3,
+    "n_steps": 48,
+    "total_area_km2": 1926.0,
+    "mass_closure_residual": 1.562149294052873e-13
+  },
+  "gates": {
+    "leakage_free": true,
+    "plastic_irreversible_ok": true,
+    "mass_closure_ok": true,
+    "beats_ml_and_static_hysteresis": true,
+    "stage1_benchmark_pass": true
+  }
+}

@@ -1,0 +1,700 @@
+{
+  "generated_at_utc": "2026-11-29T14:27:44.696644+00:00",
+  "sources": {
+    "tule_parquet": "data/curated/tule_5_022_13_observations.parquet",
+    "konya_parquet": "data/curated/konya_kcb_observations.parquet"
+  },
+  "cross_modal_alignment": {
+    "tule_5_022_13": {
+      "frame_id": "137A_05266_171717",
+      "n_stations": 3,
+      "rmse_mm_yr": 12.412,
+      "bias_mm_yr": -13.944,
+      "r_pearson": 0.9999,
+      "per_station": [
+        {
+          "station_id": "CRCN",
+          "lat": 36.11399,
+          "lon": -119.56804,
+          "n_gnss_epochs": 3671,
+          "n_insar_pixels": 36,
+          "nearest_insar_km": 0.921,
+          "has_3d_gnss": true,
+          "look_vec": [
+            -0.64759,
+            -0.11308,
+            0.75356
+          ],
+          "gnss_v_los_mm_yr": -124.748,
+          "insar_v_los_mm_yr": -118.552,
+          "raw_diff_mm_yr": 6.196,
+          "dedatum_diff_mm_yr": 20.14
+        },
+        {
+          "station_id": "P056",
+          "lat": 36.02744,
+          "lon": -119.06287,
+          "n_gnss_epochs": 4116,
+          "n_insar_pixels": 30,
+          "nearest_insar_km": 0.525,
+          "has_3d_gnss": true,
+          "look_vec": [
+            -0.67861,
+            -0.11509,
+            0.72542
+          ],
+          "gnss_v_los_mm_yr": -42.469,
+          "insar_v_los_mm_yr": -56.413,
+          "raw_diff_mm_yr": -13.944,
+          "dedatum_diff_mm_yr": 0.0
+        },
+        {
+          "station_id": "P566",
+          "lat": 36.32445,
+          "lon": -119.22929,
+          "n_gnss_epochs": 4086,
+          "n_insar_pixels": 35,
+          "nearest_insar_km": 0.67,
+          "has_3d_gnss": true,
+          "look_vec": [
+            -0.67232,
+            -0.11459,
+            0.73134
+          ],
+          "gnss_v_los_mm_yr": -4.535,
+          "insar_v_los_mm_yr": -25.999,
+          "raw_diff_mm_yr": -21.464,
+          "dedatum_diff_mm_yr": -7.52
+        }
+      ]
+    },
+    "konya_kcb_primary_frame": "087A_05240_171716",
+    "konya_kcb_frames": {
+      "087A_05240_171716": {
+        "frame_id": "087A_05240_171716",
+        "n_stations": 9,
+        "rmse_mm_yr": 13.6816,
+        "bias_mm_yr": -8.898,
+        "r_pearson": 0.848,
+        "per_station": [
+          {
+            "station_id": "AKSR",
+            "lat": 38.37039,
+            "lon": 33.99815,
+            "n_gnss_epochs": 797,
+            "n_insar_pixels": 4,
+            "nearest_insar_km": 2.023,
+            "has_3d_gnss": true,
+            "look_vec": [
+              -0.6329,
+              -0.11125,
+              0.7662
+            ],
+            "gnss_v_los_mm_yr": 8.112,
+            "insar_v_los_mm_yr": -4.939,
+            "raw_diff_mm_yr": -13.051,
+            "dedatum_diff_mm_yr": -4.153
+          },
+          {
+            "station_id": "CIHA",
+            "lat": 38.65039,
+            "lon": 32.92241,
+            "n_gnss_epochs": 737,
+            "n_insar_pixels": 4,
+            "nearest_insar_km": 0.908,
+            "has_3d_gnss": true,
+            "look_vec": [
+              -0.55734,
+              -0.10433,
+              0.8237
+            ],
+            "gnss_v_los_mm_yr": 8.505,
+            "insar_v_los_mm_yr": -3.188,
+            "raw_diff_mm_yr": -11.694,
+            "dedatum_diff_mm_yr": -2.795
+          },
+          {
+            "station_id": "HALP",
+            "lat": 37.44508,
+            "lon": 34.18338,
+            "n_gnss_epochs": 723,
+            "n_insar_pixels": 4,
+            "nearest_insar_km": 3.359,
+            "has_3d_gnss": true,
+            "look_vec": [
+              -0.63034,
+              -0.11136,
+              0.76829
+            ],
+            "gnss_v_los_mm_yr": 9.424,
+            "insar_v_los_mm_yr": 2.126,
+            "raw_diff_mm_yr": -7.299,
+            "dedatum_diff_mm_yr": 1.6
+          },
+          {
+            "station_id": "KAMN",
+            "lat": 37.19323,
+            "lon": 33.22027,
+            "n_gnss_epochs": 767,
+            "n_insar_pixels": 4,
+            "nearest_insar_km": 2.317,
+            "has_3d_gnss": true,
+            "look_vec": [
+              -0.55619,
+              -0.10428,
+              0.82449
+            ],
+            "gnss_v_los_mm_yr": 1.989,
+            "insar_v_los_mm_yr": -2.668,
+            "raw_diff_mm_yr": -4.657,
+            "dedatum_diff_mm_yr": 4.241
+          },
+          {
+            "station_id": "KAP1",
+            "lat": 37.71442,
+            "lon": 33.52828,
+            "n_gnss_epochs": 363,
+            "n_insar_pixels": 4,
+            "nearest_insar_km": 3.132,
+            "has_3d_gnss": true,
+            "look_vec": [
+              -0.58747,
+              -0.10752,
+              0.80207
+            ],
+            "gnss_v_los_mm_yr": -28.978,
+            "insar_v_los_mm_yr": -14.601,
+            "raw_diff_mm_yr": 14.378,
+            "dedatum_diff_mm_yr": 23.275
+          },
+          {
+            "station_id": "KNY1",
+            "lat": 37.8594,
+            "lon": 32.47635,
+            "n_gnss_epochs": 569,
+            "n_insar_pixels": 3,
+            "nearest_insar_km": 1.637,
+            "has_3d_gnss": true,
+            "look_vec": [
+              -0.50395,
+              -0.0979,
+              0.85816
+            ],
+            "gnss_v_los_mm_yr": -30.191,
+            "insar_v_los_mm_yr": -6.801,
+            "raw_diff_mm_yr": 23.39,
+            "dedatum_diff_mm_yr": 32.288
+          },
+          {
+            "station_id": "NEV2",
+            "lat": 38.63147,
+            "lon": 34.71077,
+            "n_gnss_epochs": 360,
+            "n_insar_pixels": 4,
+            "nearest_insar_km": 3.083,
+            "has_3d_gnss": true,
+            "look_vec": [
+              -0.68098,
+              -0.11384,
+              0.7234
+            ],
+            "gnss_v_los_mm_yr": 17.901,
+            "insar_v_los_mm_yr": 1.74,
+            "raw_diff_mm_yr": -16.161,
+            "dedatum_diff_mm_yr": -7.263
+          },
+          {
+            "station_id": "NIGD",
+            "lat": 37.95877,
+            "lon": 34.67944,
+            "n_gnss_epochs": 731,
+            "n_insar_pixels": 2,
+            "nearest_insar_km": 2.065,
+            "has_3d_gnss": true,
+            "look_vec": [
+              -0.6722,
+              -0.11382,
+              0.73157
+            ],
+            "gnss_v_los_mm_yr": 10.499,
+            "insar_v_los_mm_yr": 0.162,
+            "raw_diff_mm_yr": -10.337,
+            "dedatum_diff_mm_yr": -1.439
+          },
+          {
+            "station_id": "POZA",
+            "lat": 37.42211,
+            "lon": 34.87166,
+            "n_gnss_epochs": 739,
+            "n_insar_pixels": 4,
+            "nearest_insar_km": 0.877,
+            "has_3d_gnss": true,
+            "look_vec": [
+              -0.67503,
+              -0.11422,
+              0.7289
+            ],
+            "gnss_v_los_mm_yr": 9.727,
+            "insar_v_los_mm_yr": 0.829,
+            "raw_diff_mm_yr": -8.898,
+            "dedatum_diff_mm_yr": 0.0
+          }
+        ]
+      },
+      "160A_05254_131718": {
+        "frame_id": "160A_05254_131718",
+        "n_stations": 5,
+        "rmse_mm_yr": 10.2868,
+        "bias_mm_yr": -12.077,
+        "r_pearson": 0.6625,
+        "per_station": [
+          {
+            "station_id": "AKS1",
+            "lat": 37.04772,
+            "lon": 31.7875,
+            "n_gnss_epochs": 690,
+            "n_insar_pixels": 2,
+            "nearest_insar_km": 4.484,
+            "has_3d_gnss": true,
+            "look_vec": [
+              -0.60313,
+              -0.10916,
+              0.79014
+            ],
+            "gnss_v_los_mm_yr": 6.811,
+            "insar_v_los_mm_yr": -1.471,
+            "raw_diff_mm_yr": -8.282,
+            "dedatum_diff_mm_yr": 3.795
+          },
+          {
+            "station_id": "BEYS",
+            "lat": 37.6773,
+            "lon": 31.74655,
+            "n_gnss_epochs": 724,
+            "n_insar_pixels": 6,
+            "nearest_insar_km": 1.566,
+            "has_3d_gnss": true,
+            "look_vec": [
+              -0.60935,
+              -0.10957,
+              0.78529
+            ],
+            "gnss_v_los_mm_yr": 11.121,
+            "insar_v_los_mm_yr": -7.247,
+            "raw_diff_mm_yr": -18.368,
+            "dedatum_diff_mm_yr": -6.291
+          },
+          {
+            "station_id": "CIHA",
+            "lat": 38.65039,
+            "lon": 32.92241,
+            "n_gnss_epochs": 688,
+            "n_insar_pixels": 6,
+            "nearest_insar_km": 0.835,
+            "has_3d_gnss": true,
+            "look_vec": [
+              -0.69606,
+              -0.11433,
+              0.70882
+            ],
+            "gnss_v_los_mm_yr": 11.934,
+            "insar_v_los_mm_yr": -8.81,
+            "raw_diff_mm_yr": -20.745,
+            "dedatum_diff_mm_yr": -8.667
+          },
+          {
+            "station_id": "KAMN",
+            "lat": 37.19323,
+            "lon": 33.22027,
+            "n_gnss_epochs": 691,
+            "n_insar_pixels": 5,
+            "nearest_insar_km": 2.329,
+            "has_3d_gnss": true,
+            "look_vec": [
+              -0.69718,
+              -0.11529,
+              0.70757
+            ],
+            "gnss_v_los_mm_yr": 4.892,
+            "insar_v_los_mm_yr": -7.185,
+            "raw_diff_mm_yr": -12.077,
+            "dedatum_diff_mm_yr": 0.0
+          },
+          {
+            "station_id": "KNY1",
+            "lat": 37.8594,
+            "lon": 32.47636,
+            "n_gnss_epochs": 493,
+            "n_insar_pixels": 4,
+            "nearest_insar_km": 2.147,
+            "has_3d_gnss": true,
+            "look_vec": [
+              -0.6618,
+              -0.11331,
+              0.74107
+            ],
+            "gnss_v_los_mm_yr": -21.183,
+            "insar_v_los_mm_yr": -13.26,
+            "raw_diff_mm_yr": 7.923,
+            "dedatum_diff_mm_yr": 20.0
+          }
+        ]
+      },
+      "167D_05276_131313": {
+        "frame_id": "167D_05276_131313",
+        "n_stations": 7,
+        "rmse_mm_yr": 23.4537,
+        "bias_mm_yr": 18.97,
+        "r_pearson": -0.0005,
+        "per_station": [
+          {
+            "station_id": "AKS1",
+            "lat": 37.04772,
+            "lon": 31.7875,
+            "n_gnss_epochs": 419,
+            "n_insar_pixels": 2,
+            "nearest_insar_km": 4.348,
+            "has_3d_gnss": true,
+            "look_vec": [
+              0.70196,
+              -0.11549,
+              0.70279
+            ],
+            "gnss_v_los_mm_yr": -11.45,
+            "insar_v_los_mm_yr": 12.341,
+            "raw_diff_mm_yr": 23.791,
+            "dedatum_diff_mm_yr": 4.821
+          },
+          {
+            "station_id": "BEYS",
+            "lat": 37.6773,
+            "lon": 31.74655,
+            "n_gnss_epochs": 420,
+            "n_insar_pixels": 1,
+            "nearest_insar_km": 5.265,
+            "has_3d_gnss": true,
+            "look_vec": [
+              0.70808,
+              -0.11527,
+              0.69666
+            ],
+            "gnss_v_los_mm_yr": -13.029,
+            "insar_v_los_mm_yr": 13.426,
+            "raw_diff_mm_yr": 26.454,
+            "dedatum_diff_mm_yr": 7.485
+          },
+          {
+            "station_id": "HALP",
+            "lat": 37.44508,
+            "lon": 34.18338,
+            "n_gnss_epochs": 373,
+            "n_insar_pixels": 5,
+            "nearest_insar_km": 1.384,
+            "has_3d_gnss": true,
+            "look_vec": [
+              0.53988,
+              -0.10236,
+              0.8355
+            ],
+            "gnss_v_los_mm_yr": -13.373,
+            "insar_v_los_mm_yr": -34.02,
+            "raw_diff_mm_yr": -20.647,
+            "dedatum_diff_mm_yr": -39.617
+          },
+          {
+            "station_id": "KAMN",
+            "lat": 37.19323,
+            "lon": 33.22027,
+            "n_gnss_epochs": 398,
+            "n_insar_pixels": 3,
+            "nearest_insar_km": 0.945,
+            "has_3d_gnss": true,
+            "look_vec": [
+              0.61026,
+              -0.10974,
+              0.78457
+            ],
+            "gnss_v_los_mm_yr": -17.664,
+            "insar_v_los_mm_yr": 0.14,
+            "raw_diff_mm_yr": 17.804,
+            "dedatum_diff_mm_yr": -1.166
+          },
+          {
+            "station_id": "KAP1",
+            "lat": 37.71442,
+            "lon": 33.52828,
+            "n_gnss_epochs": 363,
+            "n_insar_pixels": 5,
+            "nearest_insar_km": 3.274,
+            "has_3d_gnss": true,
+            "look_vec": [
+              0.5963,
+              -0.10835,
+              0.79541
+            ],
+            "gnss_v_los_mm_yr": -63.599,
+            "insar_v_los_mm_yr": -3.563,
+            "raw_diff_mm_yr": 60.036,
+            "dedatum_diff_mm_yr": 41.066
+          },
+          {
+            "station_id": "KNY1",
+            "lat": 37.8594,
+            "lon": 32.47636,
+            "n_gnss_epochs": 191,
+            "n_insar_pixels": 6,
+            "nearest_insar_km": 2.701,
+            "has_3d_gnss": true,
+            "look_vec": [
+              0.66994,
+              -0.11373,
+              0.73365
+            ],
+            "gnss_v_los_mm_yr": -29.981,
+            "insar_v_los_mm_yr": -11.011,
+            "raw_diff_mm_yr": 18.97,
+            "dedatum_diff_mm_yr": 0.0
+          },
+          {
+            "station_id": "NIGD",
+            "lat": 37.95877,
+            "lon": 34.67944,
+            "n_gnss_epochs": 353,
+            "n_insar_pixels": 4,
+            "nearest_insar_km": 2.667,
+            "has_3d_gnss": true,
+            "look_vec": [
+              0.50646,
+              -0.09822,
+              0.85665
+            ],
+            "gnss_v_los_mm_yr": -11.205,
+            "insar_v_los_mm_yr": -14.906,
+            "raw_diff_mm_yr": -3.701,
+            "dedatum_diff_mm_yr": -22.671
+          }
+        ]
+      }
+    }
+  },
+  "konya_j6a_causal_insar_pde": {
+    "zero_gnss_in_training": true,
+    "strict_cutoff_utc": 1640995199,
+    "max_insar_t_end_utc_used": 1632787200,
+    "stage1_6_climate_only_rmse_mm_yr": 27.47,
+    "stage3_causal_insar_pde_rmse_mm_yr": 10.95,
+    "stage3_causal_insar_pde_median_abs_err_mm_yr": 6.173,
+    "target_rmse_mm_yr": 12.0,
+    "max_mass_closure_residual": 2.6223597945906896e-15,
+    "max_plastic_violation": 0.0,
+    "per_station": {
+      "KNY1": {
+        "district": "Konya",
+        "insar_frame_id": "087A_05240_171716",
+        "n_causal_ifgs": 54,
+        "max_insar_t_end_utc": 1632787200,
+        "causal_insar_v_z_mm_yr": -29.7206,
+        "obs_blind_secant_mm_yr": -19.484,
+        "pred_blind_secant_mm_yr": -30.711,
+        "secant_error_mm_yr": -11.227,
+        "abs_secant_error_mm_yr": 11.227,
+        "max_plastic_violation": 0.0
+      },
+      "KAMN": {
+        "district": "Karaman",
+        "insar_frame_id": "160A_05254_131718",
+        "n_causal_ifgs": 78,
+        "max_insar_t_end_utc": 1632700800,
+        "causal_insar_v_z_mm_yr": -2.0999,
+        "obs_blind_secant_mm_yr": -8.481,
+        "pred_blind_secant_mm_yr": -9.6,
+        "secant_error_mm_yr": -1.119,
+        "abs_secant_error_mm_yr": 1.119,
+        "max_plastic_violation": 0.0
+      },
+      "AKSR": {
+        "district": "Aksaray",
+        "insar_frame_id": "087A_05240_171716",
+        "n_causal_ifgs": 51,
+        "max_insar_t_end_utc": 1632787200,
+        "causal_insar_v_z_mm_yr": -3.2797,
+        "obs_blind_secant_mm_yr": -4.898,
+        "pred_blind_secant_mm_yr": -5.205,
+        "secant_error_mm_yr": -0.306,
+        "abs_secant_error_mm_yr": 0.306,
+        "max_plastic_violation": 0.0
+      },
+      "CIHA": {
+        "district": "Konya",
+        "insar_frame_id": "160A_05254_131718",
+        "n_causal_ifgs": 38,
+        "max_insar_t_end_utc": 1632700800,
+        "causal_insar_v_z_mm_yr": -17.149,
+        "obs_blind_secant_mm_yr": -4.023,
+        "pred_blind_secant_mm_yr": -22.79,
+        "secant_error_mm_yr": -18.767,
+        "abs_secant_error_mm_yr": 18.767,
+        "max_plastic_violation": 0.0
+      }
+    },
+    "kny1_counterfactual_recharge": {
+      "station": "KNY1",
+      "recharge_delta_h_m": 50.0,
+      "baseline_post_2022_plastic_mm": -38.25,
+      "counterfactual_post_2022_plastic_mm": -6.865,
+      "plastic_arrest_pct": 82.051,
+      "max_plastic_violation_cf": 0.0,
+      "pure_pde_no_external_creep": true
+    }
+  },
+  "konya_j6b_insar_karst_gradient": {
+    "target_gnss_feature_leakage_free": true,
+    "auc_insar_gradient_only": 0.8333,
+    "auc_meteo_only_stage1_6": 0.8194,
+    "auc_combined_meteo_plus_insar_gradient": 0.8333,
+    "target_auc_min": 0.8,
+    "karapinar_parcel_gradient": {
+      "lat": 37.716,
+      "lon": 33.551,
+      "frame_id": "087A_05240_171716",
+      "v_los_mm_yr": -10.5629,
+      "grad_mag_mm_per_km_yr": 1.3943,
+      "sigma_grad_mm_per_km_yr": 0.758,
+      "n_pixels": 16,
+      "mean_coherence": 0.3601
+    },
+    "per_monument": {
+      "AKSR": {
+        "label_active_corridor": 1,
+        "nearest_district": "Aksaray",
+        "insar_frame_id": "087A_05240_171716",
+        "insar_v_los_mm_yr": -2.2689,
+        "insar_grad_mm_per_km_yr": 0.2086,
+        "insar_sigma_grad_mm_per_km_yr": 0.3391,
+        "meteo_only_logit": 9.0486,
+        "combined_meteo_insar_logit": 9.0586
+      },
+      "BEYS": {
+        "label_active_corridor": 0,
+        "nearest_district": "Konya",
+        "insar_frame_id": "160A_05254_131718",
+        "insar_v_los_mm_yr": 0.2741,
+        "insar_grad_mm_per_km_yr": 0.1727,
+        "insar_sigma_grad_mm_per_km_yr": 0.3737,
+        "meteo_only_logit": 8.7691,
+        "combined_meteo_insar_logit": 8.7774
+      },
+      "CIHA": {
+        "label_active_corridor": 1,
+        "nearest_district": "Konya",
+        "insar_frame_id": "160A_05254_131718",
+        "insar_v_los_mm_yr": -9.6965,
+        "insar_grad_mm_per_km_yr": 0.803,
+        "insar_sigma_grad_mm_per_km_yr": 0.7408,
+        "meteo_only_logit": 8.7691,
+        "combined_meteo_insar_logit": 8.8077
+      },
+      "HALP": {
+        "label_active_corridor": 0,
+        "nearest_district": "Eregli",
+        "insar_frame_id": "087A_05240_171716",
+        "insar_v_los_mm_yr": 3.3314,
+        "insar_grad_mm_per_km_yr": 0.1658,
+        "insar_sigma_grad_mm_per_km_yr": 0.3458,
+        "meteo_only_logit": 8.4253,
+        "combined_meteo_insar_logit": 8.4332
+      },
+      "KAMN": {
+        "label_active_corridor": 1,
+        "nearest_district": "Karaman",
+        "insar_frame_id": "160A_05254_131718",
+        "insar_v_los_mm_yr": -1.1415,
+        "insar_grad_mm_per_km_yr": 0.7998,
+        "insar_sigma_grad_mm_per_km_yr": 0.5284,
+        "meteo_only_logit": 9.194,
+        "combined_meteo_insar_logit": 9.2324
+      },
+      "KAP1": {
+        "label_active_corridor": 1,
+        "nearest_district": "Karapinar",
+        "insar_frame_id": "087A_05240_171716",
+        "insar_v_los_mm_yr": -8.7265,
+        "insar_grad_mm_per_km_yr": 1.2901,
+        "insar_sigma_grad_mm_per_km_yr": 0.7282,
+        "meteo_only_logit": 10.4265,
+        "combined_meteo_insar_logit": 10.4884
+      },
+      "KNY1": {
+        "label_active_corridor": 1,
+        "nearest_district": "Konya",
+        "insar_frame_id": "160A_05254_131718",
+        "insar_v_los_mm_yr": -9.3547,
+        "insar_grad_mm_per_km_yr": 1.5,
+        "insar_sigma_grad_mm_per_km_yr": 0.3587,
+        "meteo_only_logit": 8.7691,
+        "combined_meteo_insar_logit": 8.8411
+      },
+      "KONY": {
+        "label_active_corridor": 0,
+        "nearest_district": "Konya",
+        "insar_frame_id": "160A_05254_131718",
+        "insar_v_los_mm_yr": -4.0425,
+        "insar_grad_mm_per_km_yr": 0.8551,
+        "insar_sigma_grad_mm_per_km_yr": 0.3802,
+        "meteo_only_logit": 8.7691,
+        "combined_meteo_insar_logit": 8.8102
+      },
+      "NEV2": {
+        "label_active_corridor": 0,
+        "nearest_district": "Aksaray",
+        "insar_frame_id": "087A_05240_171716",
+        "insar_v_los_mm_yr": 0.9735,
+        "insar_grad_mm_per_km_yr": 0.2536,
+        "insar_sigma_grad_mm_per_km_yr": 0.4543,
+        "meteo_only_logit": 9.0486,
+        "combined_meteo_insar_logit": 9.0607
+      },
+      "NIGD": {
+        "label_active_corridor": 0,
+        "nearest_district": "Eregli",
+        "insar_frame_id": "087A_05240_171716",
+        "insar_v_los_mm_yr": -0.1766,
+        "insar_grad_mm_per_km_yr": 0.1698,
+        "insar_sigma_grad_mm_per_km_yr": 0.2964,
+        "meteo_only_logit": 8.4253,
+        "combined_meteo_insar_logit": 8.4334
+      },
+      "POZA": {
+        "label_active_corridor": 0,
+        "nearest_district": "Eregli",
+        "insar_frame_id": "087A_05240_171716",
+        "insar_v_los_mm_yr": -4.1789,
+        "insar_grad_mm_per_km_yr": 0.2462,
+        "insar_sigma_grad_mm_per_km_yr": 1.0436,
+        "meteo_only_logit": 8.4253,
+        "combined_meteo_insar_logit": 8.4371
+      },
+      "YUN1": {
+        "label_active_corridor": 1,
+        "nearest_district": "Konya",
+        "insar_frame_id": "160A_05254_131718",
+        "insar_v_los_mm_yr": -1.2518,
+        "insar_grad_mm_per_km_yr": 0.3386,
+        "insar_sigma_grad_mm_per_km_yr": 0.3767,
+        "meteo_only_logit": 8.7691,
+        "combined_meteo_insar_logit": 8.7854
+      }
+    }
+  },
+  "gates": {
+    "leakage_free": true,
+    "tule_insar_gnss_align_ok": true,
+    "konya_insar_gnss_align_ok": true,
+    "konya_j6a_causal_insar_rmse_ok": true,
+    "konya_j6b_insar_gradient_ok": true,
+    "plastic_irreversible_ok": true,
+    "counterfactual_arrest_ok": true,
+    "mass_closure_ok": true
+  },
+  "overall_pass": true
+}

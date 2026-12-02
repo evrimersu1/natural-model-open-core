@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Natural Model: Open-Core 3-Continent Hydro-Geomechanical Benchmark"
+message: "If you use this benchmark, ungridded observation adapter, or coupled poroelastic solvers in research, please cite this release."
+type: software
+version: "0.1.0"
+date-released: "2026-11-28"
+license: MIT
+authors:
+  - name: "Natural Model Contributors"
+keywords:
+  - hydrogeology
+  - geomechanics
+  - land-subsidence
+  - poroelasticity
+  - insar
+  - gnss
+  - scientific-ml-benchmark
+  - expected-information-gain
+abstract: >-
+  An offline-reproducible, geography-agnostic Python/DuckDB/Parquet benchmark and
+  ungridded observation adapter for coupled aquifer hydrology, irreversible
+  elastoplastic land subsidence, Sentinel-1 InSAR assimilation, Schur-complement
+  coupled 2D multi-aquifer + multi-layer aquitard flow, strictly causal multimodal
+  drift monitoring, and dual-pass CELF Expected Information Gain active sensing
+  across California Tule (tule_5_022_13), Turkiye Konya (konya_kcb), and Valley
+  of Mexico / CDMX (mexico_cdmx).

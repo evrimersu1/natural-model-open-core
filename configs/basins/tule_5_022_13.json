@@ -1,0 +1,53 @@
+{
+  "basin_id": "tule_5_022_13",
+  "display_name": "Tule Subbasin, San Joaquin Valley, California",
+  "country": "US",
+  "authority_code": "DWR Bulletin 118: 5-022.13",
+  "role": "calibration_lab",
+  "geomechanical_regime": "ALLUVIAL_CONSOLIDATION",
+  "bbox_wgs84": {
+    "min_lon": -119.55,
+    "max_lon": -118.85,
+    "min_lat": 35.75,
+    "max_lat": 36.22
+  },
+  "buffer_km": 15.0,
+  "area_km2": 1926.0,
+  "primary_confining_unit": "Corcoran Clay (E-clay) + Tulare fine-grained interbeds",
+  "physical_priors": {
+    "specific_yield_Sy": 0.12,
+    "biot_alpha": 1.0,
+    "elastic_specific_storage_S_ske_m_inv": 5.0e-5,
+    "inelastic_specific_storage_S_skv_m_inv": 1.5e-3,
+    "aquitard_Kv_m_per_s": 1.0e-10,
+    "aquitard_thickness_m": 25.0,
+    "water_density_kg_m3": 1000.0,
+    "gravity_m_s2": 9.81
+  },
+  "data_sources": {
+    "wells": "CNRA periodic-groundwater-level-measurements + OSWCR well completion reports",
+    "insar": "CNRA TRE Altamira Sentinel-1 vertical + NASA OPERA L3 DISP-S1 (30m LOS)",
+    "geodesy_holdout": "UNR Nevada Geodetic Lab .tenv3 (P566, P565, P056) + USGS Pixley borehole extensometer",
+    "evapotranspiration": "OpenET API v2 ensemble (30m) + Land IQ crop polygons",
+    "surface_inflow": "CDEC / USGS NWIS Tule River, Lake Success, Deer Creek, Friant-Kern Canal",
+    "basin_mass_closure": "NASA GRACE/GRACE-FO mascons (valley-scale kernel integral only)"
+  },
+  "holdout_anchors": {
+    "cgps_stations": ["P566", "P565", "P056"],
+    "extensometers": ["USGS_PIXLEY"],
+    "spatial_exclusion_buffer_km": 10.0,
+    "well_holdout_fraction": 0.20,
+    "train_start": "2015-01-01",
+    "train_end": "2020-12-31",
+    "test_start": "2021-01-01",
+    "test_end": "2024-12-31"
+  },
+  "judge_targets": {
+    "insar_vs_cgps_max_rmse_mm_yr": 15.0,
+    "j1_confined_head_rmse_m": 1.5,
+    "j2_extensometer_rel_err_pct": 8.0,
+    "j3_discrete_mass_residual_max": 1.0e-6,
+    "j4_extreme_tail_rmse_mm_yr": 18.0,
+    "j4_beat_ml_pct": 25.0
+  }
+}

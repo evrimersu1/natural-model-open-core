@@ -1,0 +1,58 @@
+{
+  "basin_id": "konya_kcb",
+  "display_name": "Konya Closed Basin (Konya Kapali Havzasi), Turkiye",
+  "country": "TR",
+  "authority_code": "DSI Basin 16 (Konya Kapali Havzasi)",
+  "role": "local_commercial_beachhead_and_j6_transfer",
+  "geomechanical_regime": "ALLUVIAL_PLUS_KARST_OBRUK",
+  "bbox_wgs84": {
+    "min_lon": 32.10,
+    "max_lon": 34.40,
+    "min_lat": 37.10,
+    "max_lat": 38.60
+  },
+  "buffer_km": 20.0,
+  "area_km2": 49800.0,
+  "primary_confining_unit": "Quaternary lacustrine-alluvial clays over soluble Neogene/Miocene carbonate karst",
+  "physical_priors": {
+    "specific_yield_Sy": 0.10,
+    "biot_alpha": 1.0,
+    "elastic_specific_storage_S_ske_m_inv": 4.0e-5,
+    "inelastic_specific_storage_S_skv_m_inv": 1.2e-3,
+    "aquitard_Kv_m_per_s": 1.5e-10,
+    "aquitard_thickness_m": 20.0,
+    "water_density_kg_m3": 1000.0,
+    "gravity_m_s2": 9.81
+  },
+  "karst_adapter_priors": {
+    "enabled": true,
+    "focus_districts": ["Karapinar", "Cumra", "Karaman", "Aksaray", "Eregli"],
+    "historical_obruk_inventory_source": "AFAD / DSI Konya Obruk Inventory (680+ cataloged cover-collapse events)",
+    "critical_drawdown_rate_m_yr": 1.5,
+    "insar_gradient_precursor_mm_per_km_yr": 25.0
+  },
+  "data_sources": {
+    "wells": "DSI public piezometer records + private partner agribusiness/industrial well logs",
+    "insar": "ESA Copernicus Sentinel-1 IW SLC (PS/SBAS InSAR, 75-90+ mm/yr subsidence lobes)",
+    "geodesy_holdout": "TUSAGA-Aktif / IGS regional GNSS + AFAD/DSI obruk collapse coordinates",
+    "evapotranspiration": "FAO WaPOR (30m/100m actual ET & water productivity)",
+    "surface_inflow": "Blue Tunnel (Mavi Tunel) transfers + Taurus Mountain snowpack/runoff + ERA5/CHIRPS",
+    "basin_mass_closure": "NASA GRACE/GRACE-FO mascons (closed-basin kernel integral only)"
+  },
+  "holdout_anchors": {
+    "cgps_stations": ["KONY", "KARA"],
+    "extensometers": [],
+    "spatial_exclusion_buffer_km": 10.0,
+    "well_holdout_fraction": 0.25,
+    "train_start": "2016-01-01",
+    "train_end": "2021-12-31",
+    "test_start": "2022-01-01",
+    "test_end": "2025-12-31"
+  },
+  "judge_targets": {
+    "insar_vs_cgps_max_rmse_mm_yr": 15.0,
+    "j6_blind_insar_velocity_rmse_mm_yr": 12.0,
+    "j6_obruk_spatial_auc_min": 0.80,
+    "j3_discrete_mass_residual_max": 1.0e-6
+  }
+}

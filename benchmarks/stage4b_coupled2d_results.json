@@ -1,0 +1,178 @@
+{
+  "generated_at_utc": "2026-11-28T13:55:37.684068+00:00",
+  "zero_shot_physics_sha256_intact": true,
+  "physics_hashes": {
+    "__init__.py": "9b2b4b6bde96369d1580c72a2b8b6c78d144be1152fee44d8550a985735ac2b2",
+    "calibration.py": "8b4e3a417e8c0b6292cdcfd5fb16c194e455431f9f52ef27e1b9e2ef27ed6085",
+    "insar_assimilation.py": "bcbcf3f5dd57ab73b271fd945a3d7b3f4f788ef229e1e72134a5525790f365ed",
+    "karst_adapter.py": "e9de6641e3ec07631297835a5da572e411e9f635b1e1119e6f0a71a3081530af",
+    "mass_balance.py": "b75491c5daac05a8ef453f93d703445b062fb33b1bf9d3fbfa65299b544bf10b",
+    "poroelastic_1d.py": "00a49829ead4b4cc4887ace8b84dcff2ec564f5124f062f7bb4defd266f1d693"
+  },
+  "analytical_suite": {
+    "theis_2d": {
+      "rel_l2_error": 0.01029,
+      "target_max": 0.035,
+      "mass_residual": 1.1055563848554352e-14,
+      "antisymmetry_error": 7.632783294297951e-17,
+      "pass": true
+    },
+    "hantush_jacob_2d": {
+      "leakage_factor_B_m": 2236.1,
+      "rel_l2_error": 0.01091,
+      "target_max": 0.04,
+      "mass_residual": 4.8615793241328964e-15,
+      "antisymmetry_error": 5.551115123125783e-17,
+      "pass": true
+    },
+    "multilayer_terzaghi": {
+      "max_normalized_error": 0.00031,
+      "target_max": 0.01,
+      "cyclic_max_plastic_violation": 0.0,
+      "cyclic_final_plastic_mm": -270.502,
+      "pass": true
+    },
+    "coupled_2d_mass_closure": {
+      "max_relative_mass_residual": 9.095258916366393e-14,
+      "max_antisymmetry_error": 4.6617133622250255e-17,
+      "picard_coupling_residual": 0.0,
+      "n_picard_iterations": 3,
+      "max_plastic_violation": 0.0,
+      "max_h_upper_m": 0.0,
+      "min_h_upper_m": -6.772113001723156e-07,
+      "max_h_lower_m": 0.0,
+      "min_h_lower_m": -34.96600085353196,
+      "pass": true
+    }
+  },
+  "tri_basin_interference": {
+    "basins": {
+      "konya_kcb": {
+        "basin_id": "konya_kcb",
+        "distances_km": [
+          1.0,
+          3.0,
+          6.0
+        ],
+        "drawdown_by_distance_m": {
+          "1.0": 25.2981,
+          "3.0": 22.2337,
+          "6.0": 20.5746
+        },
+        "plastic_compaction_by_distance_mm": {
+          "1.0": 89.482,
+          "3.0": 76.197,
+          "6.0": 69.036
+        },
+        "induced_tilt_by_distance_mm_per_km_yr": {
+          "1.0": 4.961,
+          "3.0": 1.453,
+          "6.0": 0.526
+        },
+        "target_parcel_distance_km": 3.0,
+        "baseline_target_plastic_mm": 76.197,
+        "mar_buffered_target_plastic_mm": 0.96,
+        "mar_plastic_arrest_pct": 98.74,
+        "max_relative_mass_residual": 8.533697392873309e-14,
+        "max_antisymmetry_error": 5.820740807916382e-17,
+        "max_plastic_rebound_violation": 0.0,
+        "monotonic_decay_ok": true,
+        "mar_arrest_ok": true
+      },
+      "mexico_cdmx": {
+        "basin_id": "mexico_cdmx",
+        "distances_km": [
+          1.0,
+          3.0,
+          6.0
+        ],
+        "drawdown_by_distance_m": {
+          "1.0": 13.3154,
+          "3.0": 8.2964,
+          "6.0": 5.6727
+        },
+        "plastic_compaction_by_distance_mm": {
+          "1.0": 187.795,
+          "3.0": 109.754,
+          "6.0": 69.88
+        },
+        "induced_tilt_by_distance_mm_per_km_yr": {
+          "1.0": 30.506,
+          "3.0": 8.59,
+          "6.0": 2.912
+        },
+        "target_parcel_distance_km": 3.0,
+        "baseline_target_plastic_mm": 109.754,
+        "mar_buffered_target_plastic_mm": 0.0,
+        "mar_plastic_arrest_pct": 100.0,
+        "max_relative_mass_residual": 1.2335022047188991e-14,
+        "max_antisymmetry_error": 7.807869397640804e-17,
+        "max_plastic_rebound_violation": 0.0,
+        "monotonic_decay_ok": true,
+        "mar_arrest_ok": true
+      },
+      "tule_5_022_13": {
+        "basin_id": "tule_5_022_13",
+        "distances_km": [
+          1.0,
+          3.0,
+          6.0
+        ],
+        "drawdown_by_distance_m": {
+          "1.0": 29.1507,
+          "3.0": 25.0692,
+          "6.0": 22.864
+        },
+        "plastic_compaction_by_distance_mm": {
+          "1.0": 87.914,
+          "3.0": 72.774,
+          "6.0": 64.638
+        },
+        "induced_tilt_by_distance_mm_per_km_yr": {
+          "1.0": 5.659,
+          "3.0": 1.654,
+          "6.0": 0.596
+        },
+        "target_parcel_distance_km": 3.0,
+        "baseline_target_plastic_mm": 72.774,
+        "mar_buffered_target_plastic_mm": 0.0,
+        "mar_plastic_arrest_pct": 100.0,
+        "max_relative_mass_residual": 9.095258916366393e-14,
+        "max_antisymmetry_error": 6.263955601211769e-17,
+        "max_plastic_rebound_violation": 0.0,
+        "monotonic_decay_ok": true,
+        "mar_arrest_ok": true
+      }
+    },
+    "heterogeneous_margin_tilt": {
+      "basin_id": "mexico_cdmx",
+      "margin_tilt_mm_per_km_yr": 9.971,
+      "bedrock_tilt_mm_per_km_yr": 0.273,
+      "contrast_ratio": 36.57,
+      "target_min": 3.0,
+      "mass_residual": 7.69222165306778e-15,
+      "max_plastic_violation": 0.0,
+      "pass": true
+    },
+    "gates": {
+      "all_basins_monotonic_decay_ok": true,
+      "all_basins_mar_arrest_ok": true,
+      "all_basins_mass_closure_ok": true,
+      "all_basins_plastic_irreversible_ok": true,
+      "heterogeneous_margin_tilt_ok": true
+    }
+  },
+  "gates": {
+    "zero_shot_physics_intact": true,
+    "theis_analytical_ok": true,
+    "hantush_leaky_ok": true,
+    "multilayer_terzaghi_ok": true,
+    "coupled2d_mass_closure_ok": true,
+    "all_basins_monotonic_decay_ok": true,
+    "all_basins_mar_arrest_ok": true,
+    "all_basins_mass_closure_ok": true,
+    "all_basins_plastic_irreversible_ok": true,
+    "heterogeneous_margin_tilt_ok": true
+  },
+  "overall_pass": true
+}

@@ -1,0 +1,20 @@
+{
+  "total_bytes": 2452948,
+  "basins": {
+    "konya_kcb": {
+      "file": "data/fixtures/konya_kcb_fixture.parquet",
+      "rows": 16808,
+      "bytes": 876906
+    },
+    "mexico_cdmx": {
+      "file": "data/fixtures/mexico_cdmx_fixture.parquet",
+      "rows": 19043,
+      "bytes": 901494
+    },
+    "tule_5_022_13": {
+      "file": "data/fixtures/tule_5_022_13_fixture.parquet",
+      "rows": 15701,
+      "bytes": 674548
+    }
+  }
+}
